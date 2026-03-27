@@ -22,7 +22,7 @@
     "@agentkit/validator": "workspace:*",
     "@agentkit/lockfile": "workspace:*",
     "commander": "^12.1.0",
-    "yaml": "^2.5.1",
+    "yaml": "^2.8.3",
     "zod-to-json-schema": "^3.2.1"
   },
   "devDependencies": {

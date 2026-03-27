@@ -12,7 +12,7 @@
     "test": "echo \"(no tests)\""
   },
   "dependencies": {
-    "yaml": "^2.8.0"
+    "yaml": "^2.8.3"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
